@@ -1,0 +1,17 @@
+.venv/
+bin/
+data/chroma_db/
+data/sessions/
+data/models/
+data/projects/
+data/query_cache/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+*.log
